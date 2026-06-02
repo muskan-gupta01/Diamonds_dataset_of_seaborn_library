@@ -91,9 +91,9 @@ This project demonstrates how Exploratory Data Analysis can be used to uncover p
 
 ---
 
-## 👩‍💻 Author
+👩‍💻 Author Muskan Gupta
 
-### Muskan Gupta
+Connect with Me LinkedIn: linkedin.com/in/muskan-gupta-551293386
 
 **Aspiring Data Analyst**
 
